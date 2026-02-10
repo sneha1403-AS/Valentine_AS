@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/hearts.js') }}"></script>
+</head>
+<body>
+    <h1>Hi Mama ❤️</h1>
+    <p>This is something I made only for you</p>
+
+    <button onclick="loveAlert()">Next 💕</button>
+
+    <script>
+    function loveAlert() {
+        alert("You always make my heart smile ❤️");
+        window.location.href = "/message";
+    }
+    </script>
+</body>
+</html>

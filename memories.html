@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Memories ❤️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Our Memories Together 💕</h1>
+
+        <div class="memories-grid">
+            <img src="{{ url_for('static', filename='images/pic1.jpeg') }}" alt="Memory 1">
+            <img src="{{ url_for('static', filename='images/pic2.jpeg') }}" alt="Memory 2">
+            <img src="{{ url_for('static', filename='images/pic3.jpeg') }}" alt="Memory 3">
+            <!-- Add more images here -->
+        </div>
+
+        <div class="proposal-btn">
+            <button onclick="window.location.href='/proposal'">Next Step 💖</button>
+        </div>
+    </div>
+</body>
+</html>

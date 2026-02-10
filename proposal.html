@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Just One Question ❤️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Purusha💖</h1>
+    <p>
+        Nee irundhaa podhum…<br>
+        en life complete 😌❤️<br><br>
+        Will you be my Valentine forever?
+    </p>
+
+    <button onclick="yes()">YES 💍</button>
+    <button id="noBtn" onmouseover="moveNo()">NO 🙈</button>
+
+    <script src="{{ url_for('static', filename='js/hearts.js') }}"></script>
+    <script>
+        function yes() {
+            alert("YAYYY 😍 I LOVE YOU FOREVER ❤️❤️❤️");
+        }
+        function moveNo() {
+            const b = document.getElementById("noBtn");
+            b.style.position = "absolute";
+            b.style.left = Math.random() * 80 + "vw";
+            b.style.top = Math.random() * 80 + "vh";
+        }
+    </script>
+</body>
+</html>
